@@ -1,0 +1,63 @@
+
+.app main .hero {
+  padding: 0 clamp(28px, 8vw, 130px) !important;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 0 0;
+  text-align: left;
+}
+
+.hero .announcement {
+  margin-left: 0;
+}
+
+.hero .eyebrow {
+  text-align: left;
+}
+
+.navbar {
+  gap: 35px;
+}
+
+.navbar .nav-actions {
+  display: flex !important;
+  align-items: center;
+  gap: 18px !important;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.navbar .nav-actions .nav-login {
+  min-width: 95px;
+  margin-right: 6px;
+  padding: 13px 25px !important;
+  justify-content: center;
+  background: transparent !important;
+  color: #fff !important;
+  border: 1px solid #39334d !important;
+  border-radius: 9px !important;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.navbar .nav-actions .nav-login:hover {
+  background: #21182f !important;
+  border-color: #a78bfa !important;
+}
+
+.navbar .nav-actions .nav-button {
+  min-width: 145px;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .app main .hero {
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+  }
+}
